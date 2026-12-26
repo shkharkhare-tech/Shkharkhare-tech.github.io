@@ -1,6 +1,6 @@
 // Keeps the whole site on the device. The build fills in the cache name and the files.
-const CACHE = "structura-bc6ce7d5f0f5a450";
-const FILES = ["./","app-749cd1df7dc80588.bin","assets/index-CbCCmDeM.css","assets/index-DPNSduJL.js","icon-180.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"];
+const CACHE = "structura-20f692d68e0b156a";
+const FILES = ["./","app-ce6f24f6a13967c9.bin","assets/index-CbCCmDeM.css","assets/index-DySu9I6k.js","icon-180.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   // "reload" skips the browser's own cache, which may hold files of an older version.
